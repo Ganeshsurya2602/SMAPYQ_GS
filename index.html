@@ -1,0 +1,130 @@
+<!-- =========================
+FILE: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Social Media Analytics PYQ Explorer</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg1"></div>
+  <div class="bg2"></div>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="hero">
+      <div>
+        <h1>📘 Social Media Analytics</h1>
+        <p>Mumbai University • Sem 8 • PYQ Explorer</p>
+      </div>
+
+      <div class="hero-badge">
+        <span id="totalQuestions">0</span>
+        Questions
+      </div>
+    </header>
+
+    <!-- SEARCH -->
+    <section class="search-panel">
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search keyword, topic, question...">
+      </div>
+
+      <div class="filters">
+
+        <select id="moduleFilter">
+          <option value="">All Modules</option>
+        </select>
+
+        <select id="yearFilter">
+          <option value="">All Years</option>
+        </select>
+
+        <select id="monthFilter">
+          <option value="">All Sessions</option>
+          <option value="MAY">MAY</option>
+          <option value="DEC">DEC</option>
+        </select>
+
+        <select id="marksFilter">
+          <option value="">All Marks</option>
+          <option value="5">5 Marks</option>
+          <option value="10">10 Marks</option>
+        </select>
+
+        <select id="repeatFilter">
+          <option value="">All Repetitions</option>
+          <option value="2">2+ Times</option>
+          <option value="3">3+ Times</option>
+          <option value="4">4+ Times</option>
+        </select>
+
+        <button id="clearBtn">Clear Filters</button>
+
+      </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+
+      <div class="card stat-card">
+        <h3 id="showingCount">0</h3>
+        <p>Showing Questions</p>
+      </div>
+
+      <div class="card stat-card">
+        <h3>6</h3>
+        <p>Modules</p>
+      </div>
+
+      <div class="card stat-card">
+        <h3>2023 - 2025</h3>
+        <p>PYQ Coverage</p>
+      </div>
+
+    </section>
+
+    <!-- LEGEND -->
+    <section class="legend">
+
+      <div class="legend-item">
+        <span class="legend-color rep2"></span>
+        2 Times Repeated
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color rep3"></span>
+        3 Times Repeated
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color rep4"></span>
+        4+ Times Repeated
+      </div>
+
+    </section>
+
+    <!-- TABS -->
+    <div class="tabs" id="tabs"></div>
+
+    <!-- CONTENT -->
+    <main id="content"></main>
+
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
